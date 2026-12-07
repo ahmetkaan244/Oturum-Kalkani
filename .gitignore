@@ -1,0 +1,32 @@
+# Derleme çıktıları
+bin/
+obj/
+publish/
+artifacts/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Yerel araçlar
+*.log
+*.tmp
+backups/
+
+# graphify çıktıları
+graphify-out/
+
+# İşletim sistemi
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Test çıktıları
+TestResults/
