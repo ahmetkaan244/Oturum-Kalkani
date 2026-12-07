@@ -3,9 +3,6 @@
 Windows Güvenlik Günlüğü'nü izleyen, hatalı oturum açma denemelerinde kameradan fotoğraf çeken ve
 (zaman uyumsuz) bildirim gönderen bir Windows güvenlik uygulaması. WPF arayüzü + Windows Servisi.
 
-> Ürün adı **Oturum Kalkanı**'dır. Geriye dönük uyumluluk için namespace, derleme (assembly) adları,
-> servis iç adı ve `%ProgramData%\OturumKalkani` veri yolu değiştirilmemiştir.
-
 ## Özellikler
 
 - **Olay tabanlı izleme:** `EventLogWatcher` ile 4625 (başarısız oturum açma) ve isteğe bağlı
